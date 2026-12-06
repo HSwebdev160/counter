@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-color: rgb(4, 0, 33);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+.box{
+height: 40vh;
+width: 350px;
+border-radius: 30px;
+background-color: rgb(54, 54, 54);
+   box-shadow: 0px 0px 50px rgb(1, 210, 238);
+   display: flex;
+   align-items: center;
+   flex-direction: column;
+   padding: 20px;
+}
+.main{
+    color: white;
+    font-size: 50px;
+   
+}
+#result{
+    color: white;
+    font-size: 30px;
+    
+}
+#btn1{
+    height: 50px;
+    width: 50px;
+    border-radius: 30px;
+    padding: 5px;
+    border: none;
+    background-color: red;
+    color: white;
+    font-size: 40px;
+    box-shadow: 0px 0px 10px rgb(1, 210, 238);
+}
+#btn2{
+    width: 100px;
+    height: 50px;
+      border-radius: 30px;
+    padding: 5px;
+    border: none;
+    background-color: rgb(3, 187, 212);
+    color: white;
+    font-size: 20px;
+    box-shadow: 0px 0px 10px rgb(1, 210, 238);
+
+}
+#btn3{
+    height: 50px;
+    width: 50px;
+    border-radius: 30px;
+    padding: 5px;
+    border: none;
+    background-color: green;
+    color: white;
+    font-size: 40px;
+    box-shadow: 0px 0px 10px rgb(1, 210, 238);
+}
+
+</style>
+<body>
+    <div class="box">
+        <h1 class="main">counter</h1>
+        <h1 id="result"></h1>
+        <div>
+            <button id="btn1">-</button>
+            <button id="btn2">reset</button>
+            <button id="btn3">+</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
